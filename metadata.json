@@ -1,0 +1,6 @@
+{
+  "name": "Cuaderno de Estudio Musical — Guitarra y Piano",
+  "description": "Biblioteca interactiva de estudio para guitarra y piano con 9 módulos completos: Escalas y Arpegios (Néstor Crespo), Arpeggios y Scale Patterns (Don Latarski), Biblioteca de 67 Acordes, Diapasón Completo interactivo, Técnica & Shred, Calentamientos, Enciclopedia Rich Cochrane y 40 Órbitas de Acordes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
